@@ -1,5 +1,5 @@
 # ### BattleShip
-Contributors: 
+Contributors:
 Tingcong Li,
 Jake Morris,
 Alistair Woodward
@@ -9,7 +9,7 @@ Alistair Woodward
 Strategy game where 2 players take turns competing against each other in a grid configuration with ships in the ocean. Player 2 can either human or CPU.
 
 ## Target platform
-PC, Xbox One, Ps4
+PC, Xbox One, Ps4, Android, iOS
 
 ## Visual Style
 3D, third person mode
@@ -23,7 +23,7 @@ Dubstep, intense background music to enhance gameplay experience
 ## User Interface
 Pause Menu Frame
 
-This game interaction gives the player the ability to pause the game and bring up the pause menu. This is achievable with the ESC button on the keyboard. 
+This game interaction gives the player the ability to pause the game and bring up the pause menu. This is achievable with the ESC button on the keyboard.
 
 ##Assests
 The assests that are needed for this game are:
