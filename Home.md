@@ -15,7 +15,7 @@ PC, Xbox One, Ps4
 3D, third person mode
 
 ## Audio style
-Dubstep
+Dubstep, intense background music to enhance gameplay experience
 
 # Game screens and Flow
 ![game screens and flow](http://i61.tinypic.com/kal5ip.png)
