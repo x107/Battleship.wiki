@@ -21,6 +21,9 @@ Dubstep
 ![game screens and flow](http://i61.tinypic.com/kal5ip.png)
 
 ## User Interface
+Pause Menu Frame
+
+This game interaction gives the player the ability to pause the game and bring up the pause menu. This is achievable with the ESC button on the keyboard. 
 
 ##Assests
 The assests that are needed for this game are:
