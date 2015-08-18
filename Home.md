@@ -23,7 +23,7 @@ Dubstep, intense background music to enhance gameplay experience
 ## User Interface
 Pause Menu Frame
 
-This game interaction gives the player the ability to pause the game and bring up the pause menu. This is achievable with the ESC button on the keyboard. 
+This game interaction gives the player the ability to pause the game and bring up the pause menu. This is achievable with the ESC button on the keyboard. The pause menu allows the player to to access options such as New Game, Main Menu, Save Game, Load Game, Settings and Exit. 
 
 ##Assests
 The assests that are needed for this game are:
