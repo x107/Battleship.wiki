@@ -20,3 +20,7 @@ Dubstep
 ## User Interface
 
 ##Assests
+The assests that are needed for this game are:
+
+* 3D Images of various battleships, including: A destroyer, a carrier, a battleship and a submarine
+* The sound files included should be mp3 and include: Canons firing, an explosion and a sinking sound file
