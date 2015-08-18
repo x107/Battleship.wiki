@@ -25,8 +25,8 @@ Pause Menu Frame
 
 This game interaction gives the player the ability to pause the game and bring up the pause menu. This is achievable with the ESC button on the keyboard. The pause menu allows the player to to access options such as New Game, Main Menu, Save Game, Load Game, Settings and Exit. 
 
-##Assests
-The assests that are needed for this game are:
+##Assets
+The assets that are needed for this game are:
 
 * 3D Images of various battleships, including: A destroyer, a carrier, a battleship and a submarine
 * The sound files included should be mp3 and include: Canons firing, an explosion and a sinking sound file, dramatic music on loop during game play. Sound Effects for game menu.
