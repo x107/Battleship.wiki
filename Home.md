@@ -1,4 +1,4 @@
-# ### BattleShip
+# BattleShip
 Contributors: 
 Tingcong Li,
 Jake Morris,
