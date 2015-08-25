@@ -38,3 +38,9 @@ Both players have the same 5 ships: Aircraft carrier (5 tiles long), Battleship 
 When both players are ready the game begins.
 ## Objective / Rules
 The aim of the game is simple; destroy your opponent’s fleet. Players take turns selecting a location on the board. If a ship is at the selected location it is considered a hit, else it’s a miss. When an entire ship has been hit, the ship is sunk. The game is over when all of the enemy’s ship are destroyed or yours are.
+
+
+# Project Specifics
+## Code converter VB to C#
+http://converter.telerik.com
+
