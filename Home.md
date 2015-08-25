@@ -46,3 +46,7 @@ http://converter.telerik.com
 
 ## Coding standards
 http://swinbrain.ict.swin.edu.au/wiki/Swinburne_.NET_Coding_Standard
+
+## Ideas
+Add sound effects
+Make the game full screen
