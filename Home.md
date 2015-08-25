@@ -44,3 +44,5 @@ The aim of the game is simple; destroy your opponent’s fleet. Players take tur
 ## Code converter VB to C#
 http://converter.telerik.com
 
+## Coding standards
+http://swinbrain.ict.swin.edu.au/wiki/Swinburne_.NET_Coding_Standard
