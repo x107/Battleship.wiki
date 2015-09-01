@@ -48,5 +48,5 @@ http://converter.telerik.com
 http://swinbrain.ict.swin.edu.au/wiki/Swinburne_.NET_Coding_Standard
 
 ## Ideas
-Add sound effects
+Add sound effects,
 Make the game full screen
