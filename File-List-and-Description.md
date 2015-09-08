@@ -18,7 +18,7 @@ The GameController is responsible for controlling the game, managing user input,
 
 ### GameLogic.vb
 
-No idea :/
+Game Main
 
 ### GameResources.vb
 
